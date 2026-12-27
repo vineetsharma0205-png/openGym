@@ -33,9 +33,9 @@ jobs:
       - run: node scripts/catalogue/stage-media.mjs frontend/dist
       - run: npx cap sync android
         working-directory: frontend
-      - run: ./gradlew assembleDebug
+      - run: ./gradlew --no-daemon :app:assembleFdroidDebug
         working-directory: frontend/android
       - uses: actions/upload-artifact@v4
         with:
           name: openGym-Hybrid-debug-apk
-          path: frontend/android/app/build/outputs/apk/debug/*.apk
+          path: frontend/android/app/build/outputs/apk/fdroid/debug/*.apk
