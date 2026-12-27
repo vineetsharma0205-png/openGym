@@ -40,6 +40,7 @@ import RecoveryHint from '../components/RecoveryHint.jsx'
 import { FastingLine } from '../components/SisterApps.jsx'
 import { ChallengesCard } from '../components/Challenges.jsx'
 import { MeasurementsCard } from '../components/MeasurementsCard.jsx'
+import HybridCard from '../components/HybridCard.jsx'
 import { isOn } from '../lib/modules.js'
 import { Arranged, CustomizeLink } from '../components/PageLayout.jsx'
 
@@ -265,6 +266,9 @@ export default function Home() {
 
     {/* December and January: the year in openGym is ready (lib/wrapped.js homeCardYear). */}
     {on('motivation') && <WrappedHomeCard S={S} />}
+
+    {/* Plan B Hybrid Hub: Timeline, separate Nutrition DB, and Daily Checklist. */}
+    <HybridCard />
 
     {!S.routines.length && !S.active && (
       <div className="card">

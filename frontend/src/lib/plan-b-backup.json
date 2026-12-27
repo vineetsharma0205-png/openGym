@@ -1,0 +1,1281 @@
+{
+  "_ts": 1798377905852,
+  "unit": "kg",
+  "lang": "en",
+  "theme": "dark",
+  "accent": "lime",
+  "body": "male",
+  "targetW": 89,
+  "rateGoal": {
+    "dir": "lose",
+    "by": "w",
+    "lo": 0.7,
+    "hi": 0.85
+  },
+  "bodyweight": [
+    {
+      "d": "2026-12-27",
+      "at": "08:00",
+      "w": 103,
+      "t": 1798338600000
+    }
+  ],
+  "weekStart": 1,
+  "restSec": 90,
+  "speedUnit": "kmh",
+  "effort": "rir",
+  "startFrom": "plan",
+  "progDefault": "double",
+  "weighIn": false,
+  "homeMuscleSets": true,
+  "routines": [
+    {
+      "id": "r-push-a",
+      "name": "Push A · L-Sit, Elbow Lever & @cali.hoss Prep",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "prog": "double",
+      "note": "PLAN B PUSH CHECKPOINTS (edit weights/reps anytime as you feel):\n- W1-4 (Jan 4-31 | 103->99.2kg): Elbow brace 10s, shoulder stick hold 30s, foot-assisted tuck L-sit.\n- W5-7 (Feb 1-21 | ->96.9kg): Bar tuck L-sit 15s, frog/crow lean-ins, paused Deadips.\n- W8 (Feb 22-28): DIET BREAK 2700-2800 kcal (+carbs, fueled PRs).\n- W9-13 (Mar 1-Apr 4 | ->93.0kg): Bench elbow lever 5-10s, 1-leg/full bar L-sit.\n- W14-18 (Apr 5-May 9 | ->89.1kg): Floor elbow lever & 10-20s L-sit.\nMON VEG (NO EGGS): Update after Jan 3 w/ regular mess menu. Target: 2200->2000 kcal | 175g protein.",
+      "ex": [
+        {
+          "id": "cx-wrist-prep",
+          "sets": 1,
+          "mode": "time",
+          "sec": 240,
+          "restOff": true,
+          "note": "Palm lifts, finger pulses, forward & sideways leans."
+        },
+        {
+          "id": "cx-elbow-brace",
+          "sets": 2,
+          "mode": "time",
+          "sec": 10,
+          "restSec": 45,
+          "note": "12 reps -> 10s open-hand elbow brace + wrist moves + 10s overcoming isometrics (down/up/neutral/supinated)."
+        },
+        {
+          "id": "cx-shoulder-ext",
+          "sets": 2,
+          "mode": "time",
+          "sec": 45,
+          "restSec": 45,
+          "note": "2-3x/wk (@cali.hoss): Apley passes + light DB slingshots + 30-60s stick pull hold + behind-back extensions."
+        },
+        {
+          "id": "cx-support-shrugs",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "restSec": 60,
+          "note": "Locked elbows on dip bars/benches; push shoulders down tall."
+        },
+        {
+          "id": "3419",
+          "sets": 3,
+          "mode": "time",
+          "sec": 15,
+          "restSec": 90,
+          "note": "W1-4: Foot-assisted tuck -> W5-8: Tuck -> W9-13: 1-leg -> W14-18: Full L-sit 10-20s."
+        },
+        {
+          "id": "10665",
+          "sets": 3,
+          "mode": "time",
+          "sec": 10,
+          "restSec": 90,
+          "note": "W1-8: Frog/crow lean-ins + wrist prep -> W9-12: Bench elbow lever -> W13-18: Floor elbow lever."
+        },
+        {
+          "id": "0251",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 10,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 120,
+          "note": "Deadstop \"Deadips\" (@cali.hoss): 1s pause at bottom. Once 3x10 clean, add +2.5 kg belt/DB."
+        },
+        {
+          "id": "3668",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 10,
+          "weight": 24,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 90,
+          "note": "Starting weight 24 kg/hand (adjust freely by feel). Elbow-lever pressing stability."
+        },
+        {
+          "id": "3824",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "restSec": 75,
+          "note": "Fingers 45 deg out, lean shoulders forward (cue: squeeze elbows together)."
+        },
+        {
+          "id": "4852",
+          "sets": 4,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 8,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 1,
+          "restSec": 60,
+          "note": "Side delts. Bump weight +1 kg once hitting 4x15 clean."
+        },
+        {
+          "id": "0351",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 12,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 1,
+          "restSec": 60,
+          "note": "Long-head triceps; lower smoothly behind head."
+        },
+        {
+          "id": "0364",
+          "sets": 2,
+          "repsMin": 15,
+          "reps": 20,
+          "weight": 6,
+          "side": true,
+          "prog": "double",
+          "inc": 1,
+          "restSec": 45,
+          "note": "Elbow lever wrist armor."
+        },
+        {
+          "id": "0358",
+          "sets": 2,
+          "repsMin": 15,
+          "reps": 20,
+          "weight": 4,
+          "side": true,
+          "prog": "double",
+          "inc": 1,
+          "restSec": 45,
+          "note": "Balances wrist flexors."
+        },
+        {
+          "id": "2259",
+          "sets": 1,
+          "mode": "cardio",
+          "min": 18,
+          "speed": 4.5,
+          "incline": 15,
+          "restOff": true,
+          "note": "W1-2: Incline 12-15, 15 min @ 4.5 km/h hands-free. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Never hold handrails."
+        }
+      ]
+    },
+    {
+      "id": "r-pull-a",
+      "name": "Pull A · EMOM Pull-Ups, Hangs & Inverted Rows",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "prog": "double",
+      "note": "PLAN B PULL CHECKPOINTS (adjust EMOM reps/weights anytime):\n- W1-3 (Jan 4-24 | ->99.8kg): 8m x 2 EMOM | Hangs 20-30s | Lv2-3 Inverted Rows.\n- W4-6 (Jan 25-Feb 14 | ->97.7kg): 10m x 2 EMOM | All 3 hangs 30s | Lv3-4 Inverted Rows.\n- W7-10 (Feb 15-Mar 14 | W8 BREAK): 8-10m x 3 EMOM | 10-12 strict pull-ups.\n- W11-18 (Mar 15-May 9 | ->89.1kg): 10m x 3-4 EMOM | Target 15-20 pull-ups | Lv5-7 Rows.\nOVERCOMING CUE (@cali.hoss): On pull-ups, try to pull the bar apart.",
+      "ex": [
+        {
+          "id": "cx-shoulder-dislocates",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 12,
+          "restOff": true,
+          "note": "Band or stick; ribs down, smooth arc, narrow grip slowly over months."
+        },
+        {
+          "id": "5055",
+          "sets": 3,
+          "mode": "time",
+          "sec": 30,
+          "restSec": 45,
+          "note": "3-position trifecta (@cali.hoss): Set 1 Dead Hang, Set 2 Active Hang, Set 3 Depressed Hang (30s each)."
+        },
+        {
+          "id": "0688",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 10,
+          "prog": "double",
+          "restSec": 60,
+          "note": "Straight arms; pull shoulder blades down & back."
+        },
+        {
+          "id": "0652",
+          "sets": 8,
+          "reps": 2,
+          "sg": "emom-pull-a",
+          "sgName": "Pull-Up EMOM",
+          "sgCircuit": {
+            "mode": "emom",
+            "every": 60,
+            "count": 8
+          },
+          "note": "Start 8m x 2 (edit set reps or add +1-2 min as you progress). W4-6: 10x2 -> W7-10: 8-10x3 -> W11+: 10x3-4."
+        },
+        {
+          "id": "0499",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "restSec": 90,
+          "note": "10-Level (@cali.hoss): neutral spine, chest to bar. Lv1 Australian -> Lv2-4 straight/elevated legs -> Lv5+ resisted/archer."
+        },
+        {
+          "id": "1047",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 55,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 75,
+          "note": "Adjust pin weight freely based on fatigue."
+        },
+        {
+          "id": "11060",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 20,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "Rear delts & rotator cuff."
+        },
+        {
+          "id": "0406",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 26,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 60,
+          "note": "2s pause at top (upper traps)."
+        },
+        {
+          "id": "0031",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 30,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "Full-ROM elbow tendon armor."
+        },
+        {
+          "id": "cx-seated-pike-lifts",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "restSec": 60,
+          "note": "Hands beside knees, zero lean back, hold last rep 5s."
+        },
+        {
+          "id": "0472",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 12,
+          "prog": "double",
+          "restSec": 75,
+          "note": "Slow eccentric for L-sit compression."
+        },
+        {
+          "id": "2259",
+          "sets": 1,
+          "mode": "cardio",
+          "min": 18,
+          "speed": 4.5,
+          "incline": 15,
+          "restOff": true,
+          "note": "W1-2: Incline 12-15, 15 min @ 4.5 km/h hands-free. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Never hold handrails."
+        }
+      ]
+    },
+    {
+      "id": "r-legs-a",
+      "name": "Legs A · Pause Squat, RDL, Cossack & Ankle Mobility",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "prog": "double",
+      "note": "PLAN B LEGS & MOBILITY CHECKPOINTS (adjust load freely by feel):\n- W1-4 (Jan 4-31 | ->99.2kg): Rack-assisted Cossacks, partial Reverse Nordic to box, learn neutral spine.\n- W5-7 (Feb 1-21 | ->96.9kg): Deeper toes-elevated squats, smoother Cossack transitions.\n- W8 (Feb 22-28): DIET BREAK 2700-2800 kcal.\n- W9-13 (Mar 1-Apr 4 | ->93.0kg): Unassisted Cossacks, deeper ankle knee-over-toe travel.\n- W14-18 (Apr 5-May 9 | ->89.1kg): Stronger pause squat + RDL relative to BW, crisp hip/ankle ROM.\nGROUNDING CUE (@cali.hoss): 3-point foot + screw feet out on squats.",
+      "ex": [
+        {
+          "id": "4283",
+          "sets": 1,
+          "mode": "time",
+          "sec": 60,
+          "restOff": true,
+          "note": "Ankle circles both directions."
+        },
+        {
+          "id": "2569",
+          "sets": 2,
+          "reps": 12,
+          "restSec": 60,
+          "note": "6/side (@cali.hoss Three Squateers): hold rack if needed early, add low side-to-side transitions W5+."
+        },
+        {
+          "id": "cx-toes-elevated-squat",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 10,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "Toes on small weight plates (@cali.hoss ankle mobility). Add light goblet plate once clean."
+        },
+        {
+          "id": "4362",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 8,
+          "weight": 85,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 120,
+          "note": "2s pause bottom (baseline 1RM 140kg -> start crisp at 85kg; adjust +/-5-10kg by feel)."
+        },
+        {
+          "id": "0085",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 10,
+          "weight": 100,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 105,
+          "note": "Slow eccentric (baseline DL 200kg -> start crisp at 100kg). Deep hamstring stretch."
+        },
+        {
+          "id": "0585",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 45,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 75,
+          "note": "Direct quad/rectus femoris (L-sit support)."
+        },
+        {
+          "id": "cx-reverse-nordic",
+          "sets": 2,
+          "repsMin": 6,
+          "reps": 8,
+          "prog": "double",
+          "restSec": 75,
+          "note": "Plyo box/bench behind calves; lower depth stop slowly over W1-18."
+        },
+        {
+          "id": "1372",
+          "sets": 4,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 60,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "2s bottom stretch each rep."
+        },
+        {
+          "id": "3870",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "prog": "double",
+          "restSec": 60,
+          "note": "Bench reverse hypers (glutes & Elbow Lever back line)."
+        },
+        {
+          "id": "cx-neutral-spine",
+          "sets": 2,
+          "reps": 8,
+          "restSec": 45,
+          "note": "Good-morning -> round -> extend slowly (@cali.hoss). Fixes anterior tilt."
+        },
+        {
+          "id": "0715",
+          "sets": 2,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "sideRestOff": true,
+          "restSec": 45,
+          "note": "Side planks for obliques."
+        },
+        {
+          "id": "2259",
+          "sets": 1,
+          "mode": "cardio",
+          "min": 18,
+          "speed": 4.5,
+          "incline": 15,
+          "restOff": true,
+          "note": "W1-2: Incline 12-15, 15 min @ 4.5 km/h hands-free. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Never hold handrails."
+        },
+        {
+          "id": "cx-elephant-walks",
+          "sets": 1,
+          "reps": 40,
+          "restOff": true
+        },
+        {
+          "id": "cx-seated-pike-stretch",
+          "sets": 1,
+          "mode": "time",
+          "sec": 90,
+          "restOff": true
+        },
+        {
+          "id": "4557",
+          "sets": 1,
+          "mode": "time",
+          "sec": 90,
+          "side": true,
+          "sideRestSec": 10,
+          "restOff": true
+        },
+        {
+          "id": "cx-thoracic-bench",
+          "sets": 1,
+          "reps": 12,
+          "restOff": true
+        }
+      ]
+    },
+    {
+      "id": "r-push-b",
+      "name": "Push B · Handstand, Archer Push, Shoulder Ext & Delts",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "prog": "double",
+      "note": "PLAN B PUSH B CHECKPOINTS (weights/reps editable any day):\n- W1-4 (Jan 4-31 | ->99.2kg): Shoulder ext 2-3x/wk hits 30-45s stick hold; Archer push-up Var A (anti-rotation).\n- W5-7 (Feb 1-21 | ->96.9kg): Wall handstand 25-35s, CG Bench steady, cleaner Archers.\n- W8 (Feb 22-28): DIET BREAK 2700-2800 kcal.\n- W9-13 (Mar 1-Apr 4 | ->93.0kg): Bench elbow lever 10s, smooth overhead press lockout.\n- W14-18 (Apr 5-May 9 | ->89.1kg): Floor elbow lever holds + strong relative dips/push-ups.\nTHU VEG (NO EGGS): Skip Egg Masala & Poori; swap Soya/Chana + Soy Isolate.",
+      "ex": [
+        {
+          "id": "cx-wrist-prep",
+          "sets": 1,
+          "mode": "time",
+          "sec": 240,
+          "restOff": true
+        },
+        {
+          "id": "cx-elbow-brace",
+          "sets": 2,
+          "mode": "time",
+          "sec": 10,
+          "restSec": 45,
+          "note": "Straight-arm elbow brace + overcoming wrist isometrics."
+        },
+        {
+          "id": "cx-shoulder-ext",
+          "sets": 2,
+          "mode": "time",
+          "sec": 45,
+          "restSec": 45,
+          "note": "Hits @cali.hoss 2-3x/wk shoulder extension frequency."
+        },
+        {
+          "id": "3419",
+          "sets": 3,
+          "mode": "time",
+          "sec": 15,
+          "restSec": 90,
+          "note": "Same weekly progression as Push A."
+        },
+        {
+          "id": "6545",
+          "sets": 3,
+          "mode": "time",
+          "sec": 25,
+          "restSec": 75,
+          "note": "Active tall shoulders, ribs tucked."
+        },
+        {
+          "id": "10665",
+          "sets": 3,
+          "mode": "time",
+          "sec": 10,
+          "restSec": 90,
+          "note": "W1-8 lean-ins -> W9-12 bench -> W13-18 floor."
+        },
+        {
+          "id": "0030",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 8,
+          "weight": 75,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 120,
+          "note": "Baseline bench 1RM 105kg -> start crisp 75kg; adjust +/-5kg by feel."
+        },
+        {
+          "id": "3294",
+          "sets": 3,
+          "repsMin": 6,
+          "reps": 10,
+          "side": true,
+          "prog": "double",
+          "restSec": 75,
+          "note": "@cali.hoss Archer A (braced anti-rotation) or B (pure 1-arm push prep). 6-10/side."
+        },
+        {
+          "id": "0319",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 12,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 1,
+          "restSec": 60,
+          "note": "Full upper-pec stretch."
+        },
+        {
+          "id": "0405",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 10,
+          "weight": 20,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 90,
+          "note": "Smooth overhead lockout; avoid back arch."
+        },
+        {
+          "id": "4852",
+          "sets": 4,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 8,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 1,
+          "restSec": 60,
+          "note": "8 direct side-delt sets/week across Push A + B."
+        },
+        {
+          "id": "1605",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 27.5,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "Cable triceps pushdowns."
+        },
+        {
+          "id": "2259",
+          "sets": 1,
+          "mode": "cardio",
+          "min": 18,
+          "speed": 4.5,
+          "incline": 15,
+          "restOff": true,
+          "note": "W1-2: Incline 12-15, 15 min @ 4.5 km/h hands-free. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Never hold handrails."
+        }
+      ]
+    },
+    {
+      "id": "r-pull-b",
+      "name": "Pull B · Explosive Pulls, Pullover, 1-Arm Plank & TGU",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "prog": "double",
+      "note": "PLAN B PULL B CHECKPOINTS (weights/reps editable any day):\n- W1-4 (Jan 4-31 | ->99.2kg): 4x3-5 explosive pulls | Light 10kg DB TGU crisp form | 15-20s 1-arm plank.\n- W5-7 (Feb 1-21 | ->96.9kg): Pullovers feel deeper overhead; steady hip-lock on 1-arm plank.\n- W8 (Feb 22-28): DIET BREAK 2700-2800 kcal.\n- W9-13 (Mar 1-Apr 4 | ->93.0kg): 4x5-6 high pulls | 25-30s rock-steady 1-arm plank.\n- W14-18 (Apr 5-May 9 | ->89.1kg): Explosive chest-to-bar reps | Stronger DB TGU (14-16kg+).\nFRI VEG (NO EGGS): Paneer lunch + dinner; skip Poori & Punugulu.",
+      "ex": [
+        {
+          "id": "cx-shoulder-dislocates",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 12,
+          "restOff": true,
+          "note": "Stick or band overhead mobility."
+        },
+        {
+          "id": "5055",
+          "sets": 3,
+          "mode": "time",
+          "sec": 30,
+          "restSec": 45,
+          "note": "Dead / Active / Depressed Hang 30s each (@cali.hoss)."
+        },
+        {
+          "id": "0688",
+          "sets": 2,
+          "repsMin": 8,
+          "reps": 10,
+          "prog": "double",
+          "restSec": 60
+        },
+        {
+          "id": "0652",
+          "sets": 4,
+          "repsMin": 3,
+          "reps": 5,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 120,
+          "note": "Explosive chest-to-bar pull-ups. Add belt weight once 4x5 explosive, or increase rep ceiling."
+        },
+        {
+          "id": "0027",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 10,
+          "weight": 65,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 105,
+          "note": "Solid neutral-spine row; adjust weight freely by feel."
+        },
+        {
+          "id": "0375",
+          "sets": 2,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 18,
+          "dbLoad": "total",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 75,
+          "note": "@cali.hoss shoulder-extension accessory (alternate straight-arm & bent-arm)."
+        },
+        {
+          "id": "3914",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 25,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "Rear delt rows."
+        },
+        {
+          "id": "0406",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 26,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 60,
+          "note": "6 direct trap sets/week."
+        },
+        {
+          "id": "0313",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 14,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 1,
+          "restSec": 60,
+          "note": "Biceps + forearms."
+        },
+        {
+          "id": "cx-one-arm-plank",
+          "sets": 2,
+          "mode": "time",
+          "sec": 20,
+          "side": true,
+          "sideRestOff": true,
+          "restSec": 60,
+          "note": "@cali.hoss anti-rotation: build W1-4 15-20s -> W9-18 30s zero hip shift."
+        },
+        {
+          "id": "0551",
+          "sets": 2,
+          "repsMin": 2,
+          "reps": 3,
+          "weight": 10,
+          "side": true,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 75,
+          "note": "Use a LIGHT dumbbell (not barbell early!). Full-body hip/thoracic/shoulder control."
+        },
+        {
+          "id": "2259",
+          "sets": 1,
+          "mode": "cardio",
+          "min": 18,
+          "speed": 4.5,
+          "incline": 15,
+          "restOff": true,
+          "note": "W1-2: Incline 12-15, 15 min @ 4.5 km/h hands-free. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Never hold handrails."
+        }
+      ]
+    },
+    {
+      "id": "r-legs-b",
+      "name": "Legs B · DB Cossack, Good Morning B, Frog & Split Squat",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "prog": "double",
+      "note": "PLAN B LEGS B & HIP CHECKPOINTS (weights/reps editable any day):\n- W1-4 (Jan 4-31 | ->99.2kg): Frog holds gentler range | Light DB Cossack | Crisp Good Morning Var B.\n- W5-7 (Feb 1-21 | ->96.9kg): Deeper frog rocks (frog pose unlocks W6-10!) & stronger split squat.\n- W8 (Feb 22-28): DIET BREAK 2700-2800 kcal.\n- W9-13 (Mar 1-Apr 4 | ->93.0kg): Loaded Cossacks + deeper Good Morning stretch for L-sit pike.\n- W14-18 (Apr 5-May 9 | ->89.1kg): Solid hip mobility + straddle/pike comfort.\nSAT VEG (NO EGGS): 1 Aloo Paratha+Sprouts+Soy | Skip Pani Poori, Methi Poori & Gulab Jamun.",
+      "ex": [
+        {
+          "id": "4283",
+          "sets": 1,
+          "mode": "time",
+          "sec": 60,
+          "restOff": true
+        },
+        {
+          "id": "cx-frog-holds-rocks",
+          "sets": 2,
+          "mode": "time",
+          "sec": 45,
+          "restSec": 45,
+          "note": "@cali.hoss Stage 2 adductor opener; gently rock hips back. Unlocks frog pose (W6-10)."
+        },
+        {
+          "id": "4562",
+          "sets": 2,
+          "repsMin": 6,
+          "reps": 8,
+          "weight": 10,
+          "side": true,
+          "dbLoad": "total",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 75,
+          "note": "@cali.hoss Stage 1 loaded adductor strength (hold 1 DB goblet style)."
+        },
+        {
+          "id": "2290",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 10,
+          "weight": 16,
+          "side": true,
+          "dbLoad": "each",
+          "prog": "double",
+          "inc": 2,
+          "restSec": 90,
+          "note": "Quads, glutes, hip-flexor stretch."
+        },
+        {
+          "id": "0044",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 10,
+          "weight": 40,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 90,
+          "note": "@cali.hoss Var. B: shins VERTICAL, knees stable, push hips back for hamstring stretch (L-sit/pike!)."
+        },
+        {
+          "id": "1060",
+          "sets": 3,
+          "repsMin": 8,
+          "reps": 12,
+          "weight": 90,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 90,
+          "note": "Glutes & hamstrings."
+        },
+        {
+          "id": "0586",
+          "sets": 3,
+          "repsMin": 10,
+          "reps": 12,
+          "weight": 40,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 75,
+          "note": "Lying leg curl."
+        },
+        {
+          "id": "0585",
+          "sets": 3,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 45,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 75,
+          "note": "Leg extension."
+        },
+        {
+          "id": "1372",
+          "sets": 4,
+          "repsMin": 12,
+          "reps": 15,
+          "weight": 60,
+          "prog": "double",
+          "inc": 2.5,
+          "restSec": 60,
+          "note": "8 direct calf sets/week."
+        },
+        {
+          "id": "cx-tuck-dragon-flag",
+          "sets": 2,
+          "repsMin": 4,
+          "reps": 6,
+          "prog": "double",
+          "restSec": 90,
+          "note": "Slow tuck lowering without arching lower back."
+        },
+        {
+          "id": "3419",
+          "sets": 2,
+          "mode": "time",
+          "sec": 12,
+          "restSec": 60,
+          "note": "Light L-sit touch-up."
+        },
+        {
+          "id": "2259",
+          "sets": 1,
+          "mode": "cardio",
+          "min": 18,
+          "speed": 4.5,
+          "incline": 15,
+          "restOff": true,
+          "note": "W1-2: Incline 12-15, 15 min @ 4.5 km/h hands-free. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Never hold handrails."
+        },
+        {
+          "id": "cx-elephant-walks",
+          "sets": 1,
+          "reps": 40,
+          "restOff": true
+        },
+        {
+          "id": "cx-seated-pike-stretch",
+          "sets": 1,
+          "mode": "time",
+          "sec": 90,
+          "restOff": true
+        },
+        {
+          "id": "4557",
+          "sets": 1,
+          "mode": "time",
+          "sec": 90,
+          "side": true,
+          "sideRestSec": 10,
+          "restOff": true
+        }
+      ]
+    },
+    {
+      "id": "r-timeline",
+      "name": "📍 Plan B Timeline & Checkpoints (Jan 4 → May 9)",
+      "folder": "Plan B · Jan 4–May 9 (103→89kg)",
+      "note": "PRE (Dec 26-Jan 3): ~103 kg | Maint 2700-2850 kcal | Practice 165-180g protein & habits.\nW1 (Jan 4-10): ~101.5 kg | 2200-2250 kcal | Learn elbow brace, 30s hang starts, EMOM 8x2.\nW4 (Jan 31): ~99.2 kg | 8-10 pull-ups | 30s dead/active/depressed hangs | Frog holds easier.\nW7 (Feb 21): ~96.9 kg | 10-12 pull-ups | Bar tuck L-sit 15s | Assisted Cossack flat-heel.\nW8 BREAK (Feb 22-28): 2700-2800 kcal (mostly +carbs) | 97.5-98 kg water bump OK | Reset.\nW13 (Apr 4): ~93.0 kg | 2100-2200 kcal | 12-15 pull-ups | Bench elbow lever | Good Morning deep.\nW17-18 (May 2-9): ~89.9 -> 89.1 kg | 2000-2100 kcal | 15-20 pull-ups | 10-20s L-sit | Elbow lever | Ankle/hip/shoulder mobility.\nREVERSE (May 10-Jun 6): 2250-2350 (2w) -> 2500-2650 kcal (2w) | Lock in ~89-90 kg.\nFLEXIBLE LOGGING: Tap weight/reps anytime to adjust up or down based on energy.",
+      "ex": []
+    }
+  ],
+  "week": {
+    "1": [
+      "r-push-a"
+    ],
+    "2": [
+      "r-pull-a"
+    ],
+    "3": [
+      "r-legs-a"
+    ],
+    "4": [
+      "r-push-b"
+    ],
+    "5": [
+      "r-pull-b"
+    ],
+    "6": [
+      "r-legs-b"
+    ]
+  },
+  "dayPlan": {},
+  "dayNotes": {},
+  "dayForm": {},
+  "workouts": [],
+  "active": null,
+  "customEx": [
+    {
+      "id": "cx-wrist-prep",
+      "n": "Wrist Prep & Mobility Flow",
+      "bp": "lower arms",
+      "eq": "body weight",
+      "tg": "forearm",
+      "primaries": [
+        "forearm"
+      ],
+      "muscleGroups": [
+        "forearm"
+      ],
+      "mv": 2,
+      "hd": true,
+      "custom": true,
+      "desc": "Palm lifts, finger pulses, and gentle forward/sideways wrist leans before push and balance work."
+    },
+    {
+      "id": "cx-elbow-brace",
+      "n": "Elbow Bracing & Wrist Overcoming Isometrics (@cali.hoss)",
+      "bp": "lower arms",
+      "eq": "body weight",
+      "tg": "forearm",
+      "primaries": [
+        "forearm"
+      ],
+      "secondaries": [
+        "triceps",
+        "biceps"
+      ],
+      "muscleGroups": [
+        "forearm",
+        "triceps",
+        "biceps"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Arms straight (no hyperextension), open hands: squeeze elbow from all sides (12 reps -> 10s holds + wrist circles), then 10s overcoming isometric pushes down/up/neutral/supinated. Stop pushing before releasing brace."
+    },
+    {
+      "id": "cx-shoulder-ext",
+      "n": "Shoulder Extension Flow & Stick Hold (@cali.hoss)",
+      "bp": "shoulders",
+      "eq": "body weight",
+      "tg": "front-delts",
+      "primaries": [
+        "front-delts",
+        "rear-delts"
+      ],
+      "secondaries": [
+        "triceps",
+        "upper-back"
+      ],
+      "muscleGroups": [
+        "front-delts",
+        "rear-delts",
+        "triceps",
+        "upper-back"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Apley scratch passes, light DB slingshots, behind-the-back stick pull hold (30-60s), and behind-the-back stick/light-bar extensions. Opens shoulders for elbow lever & dips."
+    },
+    {
+      "id": "cx-shoulder-dislocates",
+      "n": "Shoulder Dislocates (Band / Stick) (@cali.hoss)",
+      "bp": "shoulders",
+      "eq": "body weight",
+      "tg": "front-delts",
+      "primaries": [
+        "front-delts",
+        "upper-back"
+      ],
+      "secondaries": [
+        "rear-delts",
+        "chest"
+      ],
+      "muscleGroups": [
+        "front-delts",
+        "upper-back",
+        "rear-delts",
+        "chest"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Smooth overhead pass-throughs with a band or stick; keep ribs down and gradually narrow grip over weeks without shrugging or bending elbows."
+    },
+    {
+      "id": "cx-support-shrugs",
+      "n": "Parallel Bar Scapular Support Shrugs",
+      "bp": "shoulders",
+      "eq": "body weight",
+      "tg": "trapezius",
+      "primaries": [
+        "trapezius",
+        "front-delts"
+      ],
+      "secondaries": [
+        "triceps",
+        "abs"
+      ],
+      "muscleGroups": [
+        "trapezius",
+        "front-delts",
+        "triceps",
+        "abs"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Keep elbows locked straight on dip bars or two benches; push shoulders down tall away from ears."
+    },
+    {
+      "id": "cx-neutral-spine",
+      "n": "Neutral Spine Bracing Drill (@cali.hoss)",
+      "bp": "waist",
+      "eq": "body weight",
+      "tg": "abs",
+      "primaries": [
+        "abs",
+        "lower-back"
+      ],
+      "secondaries": [
+        "glutes"
+      ],
+      "muscleGroups": [
+        "abs",
+        "lower-back",
+        "glutes"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Hinge forward like a good morning, round lower back gently, then extend slowly to neutral while balancing abs and spinal erectors without losing tension."
+    },
+    {
+      "id": "cx-one-arm-plank",
+      "n": "One-Arm Plank (Anti-Rotation) (@cali.hoss)",
+      "bp": "waist",
+      "eq": "body weight",
+      "tg": "obliques",
+      "primaries": [
+        "obliques",
+        "abs"
+      ],
+      "secondaries": [
+        "front-delts",
+        "glutes"
+      ],
+      "muscleGroups": [
+        "obliques",
+        "abs",
+        "front-delts",
+        "glutes"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Hand directly under shoulder (depress & protract scapula), feet shoulder-width; brace working-side obliques, opposite obliques, abs, and glutes for zero hip shift."
+    },
+    {
+      "id": "cx-seated-pike-lifts",
+      "n": "Seated Pike Leg Lifts",
+      "bp": "waist",
+      "eq": "body weight",
+      "tg": "hip-flexors",
+      "primaries": [
+        "hip-flexors",
+        "abs"
+      ],
+      "secondaries": [
+        "quadriceps"
+      ],
+      "muscleGroups": [
+        "hip-flexors",
+        "abs",
+        "quadriceps"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Sit tall with straight legs, hands on floor beside knees/thighs (no leaning back), lift straight legs cleanly."
+    },
+    {
+      "id": "cx-elephant-walks",
+      "n": "Elephant Walks (Hamstring Mobility)",
+      "bp": "upper legs",
+      "eq": "body weight",
+      "tg": "hamstring",
+      "primaries": [
+        "hamstring"
+      ],
+      "secondaries": [
+        "calves",
+        "lower-back"
+      ],
+      "muscleGroups": [
+        "hamstring",
+        "calves",
+        "lower-back"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Hinge forward with hands on shins, bench, or floor; alternate straightening one knee at a time."
+    },
+    {
+      "id": "cx-seated-pike-stretch",
+      "n": "Seated Pike Hamstring Stretch",
+      "bp": "upper legs",
+      "eq": "body weight",
+      "tg": "hamstring",
+      "primaries": [
+        "hamstring"
+      ],
+      "secondaries": [
+        "calves",
+        "lower-back"
+      ],
+      "muscleGroups": [
+        "hamstring",
+        "calves",
+        "lower-back"
+      ],
+      "mv": 2,
+      "hd": true,
+      "custom": true,
+      "desc": "Keep spine long and hinge from the hips toward straight legs to unlock floor L-sit pike flexibility."
+    },
+    {
+      "id": "cx-thoracic-bench",
+      "n": "Thoracic Extensions on Bench",
+      "bp": "back",
+      "eq": "body weight",
+      "tg": "upper-back",
+      "primaries": [
+        "upper-back"
+      ],
+      "secondaries": [
+        "lats"
+      ],
+      "muscleGroups": [
+        "upper-back",
+        "lats"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Kneel with elbows on a bench, sink chest gently toward floor to open thoracic spine and overhead shoulder line."
+    },
+    {
+      "id": "cx-frog-holds-rocks",
+      "n": "Frog Holds & Rocks (@cali.hoss)",
+      "bp": "upper legs",
+      "eq": "body weight",
+      "tg": "adductors",
+      "primaries": [
+        "adductors"
+      ],
+      "secondaries": [
+        "glutes",
+        "hip-flexors"
+      ],
+      "muscleGroups": [
+        "adductors",
+        "glutes",
+        "hip-flexors"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Wide-knee kneeling frog position, shins parallel, neutral spine. Gently rock hips back toward heels and hold comfortably to unlock groin/adductor mobility and frog pose."
+    },
+    {
+      "id": "cx-toes-elevated-squat",
+      "n": "Toes-Elevated Wedge Squat (@cali.hoss)",
+      "bp": "upper legs",
+      "eq": "body weight",
+      "tg": "quadriceps",
+      "primaries": [
+        "quadriceps",
+        "calves"
+      ],
+      "secondaries": [
+        "glutes"
+      ],
+      "muscleGroups": [
+        "quadriceps",
+        "calves",
+        "glutes"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Elevate toes on small weight plates or a wedge to challenge ankle dorsiflexion and build strength in a stretched range. Use heels-elevated only as assistance; use toes-elevated to build mobility."
+    },
+    {
+      "id": "cx-reverse-nordic",
+      "n": "Reverse Nordic Curl (Box Gauge) (@cali.hoss)",
+      "bp": "upper legs",
+      "eq": "body weight",
+      "tg": "quadriceps",
+      "primaries": [
+        "quadriceps"
+      ],
+      "secondaries": [
+        "hip-flexors",
+        "abs"
+      ],
+      "muscleGroups": [
+        "quadriceps",
+        "hip-flexors",
+        "abs"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Kneel tall with a bench/plyo box behind calves as a depth stop; squeeze glutes and hinge back cleanly from knees without arching lower back."
+    },
+    {
+      "id": "cx-tuck-dragon-flag",
+      "n": "Tuck Dragon Flag Negatives",
+      "bp": "waist",
+      "eq": "body weight",
+      "tg": "abs",
+      "primaries": [
+        "abs"
+      ],
+      "secondaries": [
+        "hip-flexors",
+        "lats"
+      ],
+      "muscleGroups": [
+        "abs",
+        "hip-flexors",
+        "lats"
+      ],
+      "mv": 2,
+      "custom": true,
+      "desc": "Hold bench behind head, lift hips and tucked knees, lower slowly without letting lower back arch."
+    }
+  ],
+  "exNotes": {
+    "2259": "DAILY CARDIO | W1-2: Incline 12-15, 15 min @ 4.5 km/h. W3-13: Level 20, 15-20 min. W14-18: Level 20, 20 min. Hands-free. Never escalate to 60+ min (Layne Norton NEAT rule).",
+    "2569": "COSSACK TIMELINE | W1-4: Rack-assisted -> W5-8: Low side-to-side transitions -> W9-16: Unassisted flat-heel control.",
+    "3419": "L-SIT TIMELINE | W1-4: Foot-assisted tuck -> W5-7: Bar tuck 15s -> W9-13: 1-leg/full bar -> W14-18 (May 9): Clean 10-20s L-sit hold.",
+    "4562": "LOADED COSSACK (@cali.hoss Stage 1) | Start 10 kg goblet DB; adjust +/-2 kg by feel. Build strength in current ROM before forcing deeper.",
+    "5055": "HANG TRIFECTA (@cali.hoss) | Set 1: Dead hang, Set 2: Active hang, Set 3: Depressed hang. Target 30s clean each by W4-6.",
+    "10665": "ELBOW LEVER TIMELINE | W1-8: DB/BB press + dips + elbow brace + shoulder ext + frog leans -> W9-12: Bench elbow lever 5-10s -> W13-18 (May 9): Floor elbow lever holds.",
+    "0652": "PLAN B PULL-UPS | Start: 5 strict -> W4: 8-10 -> W7: 10-12 -> W13: 12-15 -> W18 (May 9): 15-20 clean reps. Pull A = EMOM (edit reps/rounds freely). Pull B = explosive chest-to-bar. Cue (@cali.hoss): try to pull the bar apart.",
+    "0499": "INVERTED ROWS (@cali.hoss 10-Level) | Neutral spine, chest to bar. W1-4: Lv2-3 -> W5-10: Lv4 elevated -> W11-18: Lv5-7 resisted/narrow/archer.",
+    "cx-elbow-brace": "W1-2: Learn brace (12 reps -> 10s hold). W3-6: Add wrist moves + 10s overcoming isometrics. W7+: Keep brace in dips/planks/elbow lever.",
+    "cx-shoulder-ext": "@cali.hoss 2-3x/wk | W1-4: 30s stick pull hold -> W5-8: 45-60s + light behind-back ext -> W9-18: Deeper controlled range.",
+    "0044": "GOOD MORNING VAR. B (@cali.hoss) | Shins vertical, knees stable, push hips back for deep hamstring stretch. Start 40 kg; adjust freely by feel.",
+    "cx-frog-holds-rocks": "FROG POSE TIMELINE | W1-4: Gentle high frog rocks -> W6-10: Comfortable low frog hold -> W11-18: Active straddle/hip control.",
+    "cx-toes-elevated-squat": "ANKLE DORSIFLEXION TIMELINE | W1-8: BW on small plates -> W9-16: Deeper knee-over-toe + optional 5-10 kg plate.",
+    "cx-one-arm-plank": "ONE-ARM PLANK TIMELINE | W1-4: 15-20s w/ zero shift -> W9-18: Rock-steady 30s/side."
+  },
+  "exWeights": {},
+  "favEx": [
+    "0652",
+    "3419",
+    "10665",
+    "2259",
+    "0251",
+    "5055",
+    "cx-elbow-brace",
+    "cx-shoulder-ext",
+    "0044",
+    "2569"
+  ],
+  "measurements": [],
+  "customMeasurements": [],
+  "gymCards": [],
+  "equipProfiles": []
+}
